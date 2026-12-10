@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إلى روان ♡</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap');
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(145deg, #fff4f1, #f8e4e7, #fff8ed);
+  font-family: 'Cairo', sans-serif;
+  color: #79545c;
+  overflow-x: hidden;
+}
+
+.flower {
+  position: fixed;
+  font-size: 27px;
+  animation: float 5s ease-in-out infinite;
+  pointer-events: none;
+  opacity: .75;
+}
+
+.f1 { top: 8%; left: 8%; }
+.f2 { top: 24%; right: 7%; animation-delay: 1s; }
+.f3 { bottom: 12%; left: 10%; animation-delay: 2s; }
+.f4 { bottom: 22%; right: 8%; animation-delay: 1.5s; }
+
+@keyframes float {
+  0%,100% { transform: translateY(0) rotate(-8deg); }
+  50% { transform: translateY(-15px) rotate(8deg); }
+}
+
+.container {
+  width: min(90%, 620px);
+  margin: 45px auto;
+  text-align: center;
+}
+
+h1 {
+  font-family: 'Amiri', serif;
+  font-size: 38px;
+  color: #ad7180;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #a8878c;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: rgba(255,255,255,.85);
+  border: 1px solid #f0d5da;
+  border-radius: 25px;
+  padding: 28px 23px;
+  box-shadow: 0 12px 35px rgba(157,103,119,.12);
+}
+
+.flower-icon {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+button {
+  border: none;
+  border-radius: 30px;
+  padding: 13px 28px;
+  background: #c88e9d;
+  color: white;
+  font-family: 'Cairo', sans-serif;
+  font-size: 15px;
+  cursor: pointer;
+  transition: .3s;
+  margin-top: 15px;
+}
+
+button:hover {
+  background: #ad7180;
+  transform: translateY(-2px);
+}
+
+.message {
+  display: none;
+  text-align: right;
+  line-height: 2.15;
+  font-size: 14px;
+  margin-top: 25px;
+  animation: appear 1s ease;
+}
+
+.message p { margin: 0 0 15px; }
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.final {
+  display: none;
+  margin-top: 25px;
+  padding: 20px;
+  background: #fff1f3;
+  border-radius: 18px;
+  color: #a65f73;
+  font-family: 'Amiri', serif;
+  font-size: 21px;
+  line-height: 1.9;
+  animation: appear 1s ease;
+}
+
+.signature {
+  margin-top: 25px;
+  color: #bd8b96;
+  font-family: 'Amiri', serif;
+  font-size: 21px;
+}
+
+.footer {
+  margin-top: 22px;
+  font-size: 12px;
+  color: #b99da2;
+}
+</style>
+</head>
+
+<body>
+
+<div class="flower f1">🌷</div>
+<div class="flower f2">🦋</div>
+<div class="flower f3">🌸</div>
+<div class="flower f4">🌷</div>
+
+<div class="container">
+
+  <div class="flower-icon">💐</div>
+  <h1>إلى روان، أخت القلب</h1>
+  <div class="subtitle">رسالة صغيرة لشخص كبير في قلبي ♡</div>
+
+  <div class="card">
+    <div style="font-size:35px;">🌷 🤍 🌷</div>
+
+    <h2 style="font-family:'Amiri',serif;color:#ad7180;">
+      كل عام وأنتِ بخير
+    </h2>
+
+    <p>عندي لج كلام من القلب...</p>
+
+    <button id="openBtn" onclick="openMessage()">
+      افتحي رسالتج ♡
+    </button>
+
+    <div class="message" id="message">
+
+      <p>إلى روان، رفيقة العمر وأخت القلب،</p>
+
+      <p>كل عام وأنتِ بخير يا أجمل من كبرت معاه، ويا أجمل صدفة صارت جزءاً من حياتي.</p>
+
+      <p>ما أعرف من وين أبدأ، ولا كيف أوصف لج مكانتج عندي، لكن اللي أعرفه إنج بالنسبة لي أكبر من مجرد صديقة. إنتِ أختي اللي ما ولدتها أمي، لكن جمعتنا الأيام وكبرنا مع بعض، وصارت بيننا ذكريات ما يقدر الزمن يمحيها.</p>
+
+      <p>كبرنا، وتغيرت فينا أشياء كثيرة، ومرت علينا أيام ومراحل مختلفة، لكن يظل في قلبي مكان لج ما يشبهه أي مكان ثاني. مكان مليان ضحكات طفولتنا، وسوالفنا، ومواقفنا، وكل التفاصيل الصغيرة اللي يمكن ننسى بعضها، لكن مستحيل ننسى شعورها.</p>
+
+      <p>أباج تعرفين إن وجودج في حياتي نعمة أعتز فيها، وإنج من الأشخاص اللي مهما مرت السنين وتغيرت الظروف، بيظلون غاليين على قلبي بنفس المكانة وأكثر.</p>
+
+      <p>في يوم ميلادج، أتمنى لج فرحاً ما ينتهي، وأياماً تشبه جمال قلبج، وأحلاماً تتحقق وحدة ورا الثانية. أتمنى أشوفج دائماً سعيدة ومطمئنة، وأكون من الناس اللي يشاركونج أجمل لحظات عمرج.</p>
+
+      <p>وإذا كان لي أمنية، فهي إننا نظل نكبر ونعيش أياماً جديدة، ونضيف ذكريات حلوة فوق كل ذكريات طفولتنا.</p>
+
+      <p>كل عام وأنتِ أختي قبل لا تكونين صديقتي، وروحاً عزيزة ما تتكرر.</p>
+
+      <div class="signature">بكل الحب، لكِ دائماً ♡</div>
+
+      <div style="text-align:center;">
+        <button onclick="showFinal()">عندي لج كلمة أخيرة 🦋</button>
+      </div>
+
+      <div class="final" id="final">
+        بعض الصديقات ما يجمعنا فيهم العمر بس، يجمعنا فيهم جزء من روحنا…
+        وإنتِ يا روان جزء من طفولتي وقلبي. 🤍
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer">صُنعت بكل الحب، لأجلكِ 🌷</div>
+
+</div>
+
+<script>
+function openMessage() {
+  document.getElementById("message").style.display = "block";
+  document.getElementById("openBtn").style.display = "none";
+}
+
+function showFinal() {
+  document.getElementById("final").style.display = "block";
+}
+</script>
+
+</body>
+</html>
